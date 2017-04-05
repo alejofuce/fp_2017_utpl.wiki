@@ -1,3 +1,2 @@
-LOL
 
 ESTO ES UN DEMO
