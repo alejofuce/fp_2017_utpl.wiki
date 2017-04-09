@@ -38,3 +38,12 @@ Las funciones son elementos de primer orden.
 ## Paradigma Lógico.
 
 Se definen reglas de inferencias lógicas a través de un motor de inferencias lógicas, resolver problemas planteados por el sistema. Basado en lógica de predicados de primer orden, los programas se componen de hechos, predicados y relaciones.
+
+## Paradigma Reactiva.
+
+Se basa en la teoría de grafos, el programa consiste en la especificación del flujo de datos entre operadores. Las hojas de cálculo se basan en este modelo.
+
+## Paradigma Orientado a Objetos.
+
+Este tipo de programación posee como idea principal encapsular estado y operaciones en objetos, estos objetos pueden comunicarse entre si, poseen clases y herencia.
+
