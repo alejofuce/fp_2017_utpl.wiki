@@ -8,7 +8,7 @@
 ### 4. Se corre el instalador como cualquier otro.
 ### 5. Listo tenemos instalado Python en nuestro computador,
 
-## Instalación de Java en GNU/Linux.
+## Instalación de Python en GNU/Linux.
 
 ### 1. Iniciamos verificando si ya tenemos el programa instalado.
 ### 2. En caso de no tenerlo instalado podemos seguir dos procesos para instalar.
