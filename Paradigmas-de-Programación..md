@@ -47,3 +47,7 @@ Se basa en la teoría de grafos, el programa consiste en la especificación del 
 
 Este tipo de programación posee como idea principal encapsular estado y operaciones en objetos, estos objetos pueden comunicarse entre si, poseen clases y herencia.
 
+
+### Bibliografía:
+
+Vaca Rodríguez, C. (2011). Paradigmas de Programación.
