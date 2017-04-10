@@ -17,7 +17,7 @@ Principalmente encontramos dos enfoques, uno imperativo que nos dice como calcul
 ## Paradigma Imperativo.
 
 Se enfoca en cómo se debe realizar el calculo, más no el porqué.
-La programación en el paradigma imperativo consiste en determinar que datos son requeridos para el calculo, asociar a estos direcciones de memoria y efectuar, paso a paso, una secuencia de transformaciones en los datos almacenados de forma tal eu el estado final represente un resultado correcto.
+La programación en el paradigma imperativo consiste en determinar que datos son requeridos para el calculo, asociar a estos direcciones de memoria y efectuar, paso a paso, una secuencia de transformaciones en los datos almacenados de forma tal que el estado final represente un resultado correcto.
 Se basa en tres conceptos importantes:
 1. Celda de memoria variable: lugar donde se almacenan valores que son reverenciados y modificados durante la ejecución de un programa.
 2. Operaciones de asignación: aquellas que permiten asociar datos o valores a la posición de la memoria o variable que los contiene.
@@ -26,7 +26,7 @@ Se basa en tres conceptos importantes:
 ## Paradigma Declarativo.
 
 Se enfoca en el que se debe calcular, sin importar el como. No existe un orden de evaluación prefijado. 
-En otras palabras, se basa enfoca en describir las propiedades de la solución buscada, dejando indeterminado el algoritmo usado para encontrar la solución. Es mas complicado que el paradigma imperativo, debido a que tiene desventajas en la eficiencia, pero ventajas en la solución de determinados problemas.
+En otras palabras, se basa en describir las propiedades de la solución buscada, dejando indeterminado el algoritmo usado para encontrar la solución. Es mas complicado que el paradigma imperativo, debido a que tiene desventajas en la eficiencia, pero ventajas en la solución de determinados problemas.
 
 
 ## Paradigma Funcional.
