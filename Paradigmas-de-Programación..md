@@ -21,7 +21,7 @@ La programación en el paradigma imperativo consiste en determinar que datos son
 Se basa en tres conceptos importantes:
 1. Celda de memoria variable: lugar donde se almacenan valores que son reverenciados y modificados durante la ejecución de un programa.
 2. Operaciones de asignación: aquellas que permiten asociar datos o valores a la posición de la memoria o variable que los contiene.
-3, Operaciones de repetición: debido a que un programa iterativo realiza normalmente su tarea ejecutando una y otra vez una secuencia de pasos elementales.
+3. Operaciones de repetición: debido a que un programa iterativo realiza normalmente su tarea ejecutando una y otra vez una secuencia de pasos elementales.
 
 ## Paradigma Declarativo.
 
