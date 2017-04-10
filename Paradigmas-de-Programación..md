@@ -50,5 +50,5 @@ Este tipo de programación posee como idea principal encapsular estado y operaci
 
 # Bibliografía:
 
- Vaca Rodríguez, C. (2011). Paradigmas de Programación.
- Joyanes Aguilar, L. (2007). Fundamentos de programación (1st ed.). McGraw-Hill Interamericana.
+## Vaca Rodríguez, C. (2011). Paradigmas de Programación.
+## Joyanes Aguilar, L. (2007). Fundamentos de programación (1st ed.). McGraw-Hill Interamericana.
