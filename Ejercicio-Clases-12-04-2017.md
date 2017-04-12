@@ -4,7 +4,7 @@ Inicio
 
     cal_1=0
     cal_2=0
-    suma=0
+    sum=0
     prom=0
 
     <<"Ingrese la primera calificacion"
