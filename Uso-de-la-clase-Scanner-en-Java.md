@@ -19,13 +19,18 @@ El carácter predeterminado que sirve de separador de tokens es el espacio en bl
 
 ### nextXxx()
 Devuelve el token como un tipo básico. Xxx es el tipo.
+
 ###next()
 Devuelve el siguiente token como un string.
+
 ###nextLine()
 Devuelve la linea entera como un string.
+
 ###hasNext()
 Devueleve un boolean, indica si existe o no un siguiente token para leer.
+
 ###hasNextXxx()
 Devueleve un boolean, indica si existe o no un siguiente token del tipo especificado en Xxx.
+
 ###useDelimiter(String)
 Establece un nuevo delimiador de token.
