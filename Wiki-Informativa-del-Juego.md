@@ -47,11 +47,11 @@ El juego consta con un nivel solamente.
 	
 Desarrollar un juego con los conocimientos adquiridos fue posible, llevando a cabo el uso del lenguaje Python, aprendido personalmente.
 Hemos sido testigos de las etapas de creación de videojuegos, teniendo la experiencia de trabajar tanto individual como colectivamente para el desarrollo del mismo.
+
 6. ANEXOS:
 
-
 Fig. 1. Menu Inicial del Juego
-
+![](https://drive.google.com/open?id=0BwRYHbtAvTFrTXUyQzNUOEpTUzA)
 Fig. 2. Menu de Instrucciones
 
 Fig. 3. Pantalla del juego
