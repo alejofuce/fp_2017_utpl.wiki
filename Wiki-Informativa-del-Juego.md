@@ -1,19 +1,12 @@
-Universidad técnica particular de Loja
-
-
-Fundamentos de Programación
-
-Informe sobre juego desarrollado 
-en pilas engine
-
+# Informe sobre juego desarrollado en pilas engine
 
 Alejandro Fuertes
 
-TEMA: 
+## TEMA: 
 
 Desarrollar un juego, cualquiera sea su preferencia de tipo, usando como base el programa Pilas Engine para el desarrollo del mismo.
 
-OBJETIVOS:
+## OBJETIVOS:
 
 Objetivo General: 
 
@@ -25,13 +18,13 @@ Implementar el uso de Python para el desarrollo del juego.
 Desarrollar un metodo de investigacion para el autoaprendizaje del estudiante.
 Implementar un plan de desarrollo del videojuego por etapas para su plena ejecución.
 
-MARCO TEÓRICO:
+## MARCO TEÓRICO:
 
 En la actualidad, el desarrollo de videojuegos está cada vez en aumento, siendo esta rama un foco muy importante para desarrolladores, Habiendo una importante cantidad de empresas dedicadas al desarrollo de los mismos. Se ha comprobado científicamente que los juegos desarrollan la capacidad motriz y la rapidez mental, siendo esto un punto importante de atención. Para nosotros como programadores en formación, es de suma importancia involucrarnos en cualquier actividad que se relacione con la escritura de código, y más para aquellos que en un futuro desean dedicarse a esta actividad.
 
 Desarrollar un videojuego implica tener nociones básicas-intermedias del lenguaje que usamos para escribir el código, es por ello que hemos utilizado la plataforma pilas engine en la cual con el lenguaje de programación Python podemos crear un juego.
 
-DESARROLLO DE LA PROPUESTA.
+## DESARROLLO DE LA PROPUESTA.
 
 El juego planteado a continuación se fundamenta en alimentar al mono el cual solo come bananas, pierde al momento de ingerir helado; el juego cuenta con un solo nivel. 
 
@@ -43,12 +36,12 @@ Usted pierde el juego al momento que ingiere helado, ya que es un alimento no ap
 
 El juego consta con un nivel solamente.
 
-5. CONCLUSIONES:
+## CONCLUSIONES:
 	
 Desarrollar un juego con los conocimientos adquiridos fue posible, llevando a cabo el uso del lenguaje Python, aprendido personalmente.
 Hemos sido testigos de las etapas de creación de videojuegos, teniendo la experiencia de trabajar tanto individual como colectivamente para el desarrollo del mismo.
 
-6. ANEXOS:
+## ANEXOS:
 
 Fig. 1. Menu Inicial del Juego
 
