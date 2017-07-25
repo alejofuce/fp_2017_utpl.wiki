@@ -52,6 +52,20 @@ Hemos sido testigos de las etapas de creación de videojuegos, teniendo la exper
 
 Fig. 1. Menu Inicial del Juego
 ![](https://plus.google.com/photos/photo/110824325254651531709/6446728666778394866?icm=false&authkey=CMju4OeVmsuXsQE)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Fig. 2. Menu de Instrucciones
 
 Fig. 3. Pantalla del juego
