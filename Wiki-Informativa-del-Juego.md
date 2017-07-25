@@ -51,25 +51,27 @@ Hemos sido testigos de las etapas de creación de videojuegos, teniendo la exper
 6. ANEXOS:
 
 Fig. 1. Menu Inicial del Juego
+
+
 ![](https://plus.google.com/photos/photo/110824325254651531709/6446728666778394866?icm=false&authkey=CMju4OeVmsuXsQE)
-
-
-
-
-
-
-
-
-
-
-
 
 
 
 Fig. 2. Menu de Instrucciones
 
+
+![](https://plus.google.com/photos/110824325254651531709/album/6446732138643113185/6446732140962551058?authkey=CICNxf-owOaf4gE)
+
+
 Fig. 3. Pantalla del juego
 
-Fig. 4. Juego en ejecucion caen objetos
 
-Fig. 5. Cuando colisiona con helado juego perdido.
+![](https://plus.google.com/photos/110824325254651531709/album/6446732138643113185/6446732138187059538?authkey=CICNxf-owOaf4gE)
+
+
+Fig. 4. Cuando colisiona con helado juego perdido.
+
+
+
+![](https://plus.google.com/photos/110824325254651531709/album/6446732138643113185/6446732140856505042?authkey=CICNxf-owOaf4gE)
+
