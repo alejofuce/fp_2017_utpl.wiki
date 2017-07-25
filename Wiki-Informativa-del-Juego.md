@@ -52,6 +52,9 @@ Hemos sido testigos de las etapas de creación de videojuegos, teniendo la exper
 
 Fig. 1. Menu Inicial del Juego
 
+document.Add(menuinicio);
+
+
 Fig. 2. Menu de Instrucciones
 
 Fig. 3. Pantalla del juego
