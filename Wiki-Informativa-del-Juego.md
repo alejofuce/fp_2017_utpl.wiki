@@ -59,7 +59,7 @@ Fig. 2. Menu de Instrucciones
 Fig. 3. Pantalla del juego
 
 
-![](https://plus.google.com/photos/110824325254651531709/album/6446732138643113185/6446732138187059538?authkey=CICNxf-owOaf4gE)
+![](https://lh3.googleusercontent.com/WBr48gyxHXrCqVoFzlCtBjjL5b5RldiVktNFi3K-wbUXBkArI76JoTk9FuOdjt2rpe4VmEM6NYnax1xCbtyL3M0WyV-cuVGuRHlpkSdg8T1JSxhjdr2XS2EVCn_O3VjfyPetTKC6uyfN3MiaMfUjg5zTKTrzdVhn1ROewecoFgTOrnPjAXTk0fuSJGqVceYqWshE5gvZbgxsVLbRS-2LDy9Me7MPzUkUPtU1ru-In9CnEyedEtZFvx-e_29P1jv3RJ1oaW-Fx3OWv16igKTa8WpqIw7n9y5lqQynFNWWSn6GAlOgi2pKaXu5pLooplITDY0k7I9zU92aKuK7SYsl82DIJwYkE5ZwqAPOJWA4n6FdLPuCdXM2KTsQA0itQ9jl8wdPI3XscbTIA444SHAOMiO9o99QGuRwmBQMXH_5dvkkri4q6kOwuTJSihAws9RP30r0--eEPOejklWmbwWhVpRI6-Dfr4N2TAhklB8bY1YhTFy195Hj_0--WMh3we4VzqCgNGUOAfFpnsBTJQfNyEIXMCXGGvkugDbic5-1pmhAztq5YTPv-a5unQfo2D7oqtG7dk5wg_6v3wU_TSEGSbfqOMFUrJRcAXBxPBdY7hAmUbiblNgarjbL=w1087-h875-no)
 
 
 Fig. 4. Cuando colisiona con helado juego perdido.
